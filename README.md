@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 🚀 **我正在参加「B站AI创造公开赛」，会在 B 站持续更新自己的 Build in Public 过程，来 B 站看我的 AI 作品吧。**
+
 # [🚀观看我的哔哩哔哩视频](https://www.bilibili.com/video/BV1gM411L7K3/)
 
 <div align="center">
